@@ -1,0 +1,185 @@
+body {
+  width: 100vw;
+  height: 100vh; 
+  text-align: center;
+  background: url("assets/gameBackground.png") no-repeat center/cover;
+  font-family: sans-serif;
+  overflow: hidden;
+}
+h2{
+  display: none;
+}
+
+
+canvas {
+  background-image: #fffbe7;
+
+/* 
+  display: block;
+  width: 100vw;
+  height: 100vh; */
+}
+
+/* html, body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  height: 100%;
+} */
+
+/*게임시작 부분*/
+#gameName {
+  position: absolute;
+  top:16.484%;
+  left: 50%;
+  transform: translate(-50%);
+  background: url("assets/gameName.png") no-repeat center/contain;
+  width: 35.677%;
+  height: 27.401%;
+}
+#startBtn {
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 2.25rem 6.06rem;
+  border-radius: 100px;
+  font-size: 2.812rem;
+  z-index: 10;
+  background: linear-gradient(to right,#372D37,#A92A86);
+  color: #fff;
+  font-weight: bold;
+  border: none;
+}
+
+#startBtn:hover{
+  border: 5px solid #94718A;
+}
+
+
+/*게임진행 부분*/
+#game_main{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border-top-left-radius: 17px;
+  border-top-right-radius: 17px;
+  transform: translate(-50%, -50%);
+  background: url(assets/gameMainBackground.png) no-repeat center/contain;
+  box-shadow: 0px 0px 39px 6px rgba(255,255,255,0.78);
+}
+
+.game_main_top{
+  width: 555px;
+  height: 67px;
+  background-color: #000;
+  border-top-left-radius: 17px;
+  border-top-right-radius: 17px;
+  box-shadow: 0px 0px 39px 6px rgba(255,255,255,0.78);
+
+}
+.game_main_top_circle{
+  width: 60px;
+  height: 14px;
+  padding-top: 25px;
+  padding-left: 65px;
+  display: flex;
+  justify-content: space-between; 
+}
+.game_main_top_circle .dot{
+  width: 14px;
+  height: 14px;
+  border-radius: 100%;
+  background-color: #fff;
+}
+
+
+#game_score{
+  width: 263px;
+  height: 306px;
+  background-color: #fff;
+  position: absolute;
+  top: 17.708%;
+  right: 20.087%;
+  border-radius: 17px;
+  
+}
+.game_score_top{
+  width: 263px;
+  height: 67px;
+  background-color: #000;
+  border-top-left-radius: 17px;
+  border-top-right-radius: 17px;
+  color: #fff;
+  font-size: 2rem;
+  line-height: 67px;
+}
+.game_score_image{
+  width: 85px;
+  height: 85px;
+  background: url("assets/winner.png") no-repeat center/contain;
+  margin: 0 auto;
+  margin-top: 28px;
+}
+input[type=text]{
+  width: 128px;
+  height: 42px;
+  margin-top: 25px;
+  color: #ea2121;
+  text-align: center;
+  font-size: 3.562rem;
+  font-weight: bold;
+  border: none;
+}
+
+
+/*게임 오버*/
+.game_over{
+  width: 570px;
+  height: 306px;
+  border-radius: 17px;
+  background: #fff;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+#modal{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0,0,0,0.7);
+}
+.game_over_top{
+  width: 570px;
+  height: 67px;
+  background: linear-gradient(to right,#372D37,#A92A86);
+  font-size: 2rem;
+  font-weight: bold;
+  line-height: 67px;
+  color: #fff;
+  text-align: center;
+  border-top-left-radius: 17px;
+  border-top-right-radius: 17px;
+}
+#end_game input{
+  width: 24px;
+  height: 24px;
+  background: url("assets/reload.png") no-repeat center/contain;
+  border: none;
+  position: absolute;
+  top:7.5%;
+  right: 3%;
+} 
+#score-text {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  font-weight: bold;
+  transform: translate(-50%, -50%);
+  font-size: 3.562rem;
+  font-family: pretendard, sans-serif;
+  z-index: 100;
+}

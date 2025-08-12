@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>TNA 게임</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>TNA 게임</h2>
+  <section id="start_page">
+    <div id="gameName"></div>
+    <button id="startBtn">GAME START</button>
+  </section>
+  <section id="game_page" style="display: none;">
+    <div id="game_main">
+      <div class="game_main_top">
+        <div class="game_main_top_circle">
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+        </div>
+      </div>
+      <canvas id="gameCanvas" width="555" height="793" style="display: none;"></canvas>
+    
+    </div>
+    <div id="game_score">
+      <div class="game_score_top">현재 1등 점수</div>
+      <div class="game_score_image"></div>
+      <input type="text" id="1st_score" placeholder="현재 1등 점수 입력">
+    </div>
+  </section>
+
+  <section id="end_game" style="display: none;">
+    <div id="modal"></div>
+    <div class="game_over">
+      <div class="game_over_top">GAME OVER
+        <div class="close_btn">
+          <form>
+            <input type="button" onClick="window.location.href=window.location.href">
+          </form>
+        </div>
+
+      </div>
+      <p id="score-text">점</p>
+    </div>
+  </section>
+  <script src="game.js"></script>
+</body>
+</html>
